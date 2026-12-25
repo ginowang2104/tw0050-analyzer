@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24 17:24",
-  "build_ts": 1798133069,
+  "updated_at": "2026-12-25 17:18",
+  "build_ts": 1798219134,
   "top100": [
     {
       "code": "2330",
       "name": "台積電",
-      "close": 2065.0,
-      "market_cap": 53550333663050.0,
+      "close": 2120.0,
+      "market_cap": 54976613736400.0,
       "market_cap_method": "A",
       "rank": 1,
       "in_0050": true,
@@ -15,8 +15,8 @@
     {
       "code": "2454",
       "name": "聯發科",
-      "close": 3510.0,
-      "market_cap": 5633282913570.0,
+      "close": 3515.0,
+      "market_cap": 5641307533105.0,
       "market_cap_method": "A",
       "rank": 2,
       "in_0050": true,
@@ -25,8 +25,8 @@
     {
       "code": "2317",
       "name": "鴻海",
-      "close": 219.5,
-      "market_cap": 3089626356091.5,
+      "close": 225.0,
+      "market_cap": 3167042961825.0,
       "market_cap_method": "A",
       "rank": 3,
       "in_0050": true,
@@ -35,8 +35,8 @@
     {
       "code": "2308",
       "name": "台達電",
-      "close": 990.0,
-      "market_cap": 2571567895710.0,
+      "close": 1035.0,
+      "market_cap": 2688457345515.0,
       "market_cap_method": "A",
       "rank": 4,
       "in_0050": true,
@@ -45,8 +45,8 @@
     {
       "code": "3711",
       "name": "日月光投控",
-      "close": 496.5,
-      "market_cap": 2228336309149.5,
+      "close": 508.0,
+      "market_cap": 2279949335444.0,
       "market_cap_method": "A",
       "rank": 5,
       "in_0050": true,
@@ -55,8 +55,8 @@
     {
       "code": "2881",
       "name": "富邦金",
-      "close": 125.5,
-      "market_cap": 1757924301476.0,
+      "close": 124.5,
+      "market_cap": 1743916936524.0,
       "market_cap_method": "A",
       "rank": 6,
       "in_0050": true,
@@ -75,8 +75,8 @@
     {
       "code": "2882",
       "name": "國泰金",
-      "close": 94.2,
-      "market_cap": 1381839594057.6,
+      "close": 95.5,
+      "market_cap": 1400909567224.0,
       "market_cap_method": "A",
       "rank": 8,
       "in_0050": true,
@@ -85,8 +85,8 @@
     {
       "code": "2412",
       "name": "中華電",
-      "close": 169.5,
-      "market_cap": 1314887189377.5,
+      "close": 170.0,
+      "market_cap": 1318765912650.0,
       "market_cap_method": "A",
       "rank": 9,
       "in_0050": true,
@@ -95,8 +95,8 @@
     {
       "code": "2382",
       "name": "廣達",
-      "close": 289.5,
-      "market_cap": 1189158141564.0,
+      "close": 296.0,
+      "market_cap": 1215857719872.0,
       "market_cap_method": "A",
       "rank": 10,
       "in_0050": true,
@@ -105,8 +105,8 @@
     {
       "code": "2383",
       "name": "台光電",
-      "close": 3090.0,
-      "market_cap": 1107212242260.0,
+      "close": 3250.0,
+      "market_cap": 1164543620500.0,
       "market_cap_method": "A",
       "rank": 11,
       "in_0050": true,
@@ -115,8 +115,8 @@
     {
       "code": "2891",
       "name": "中信金",
-      "close": 55.2,
-      "market_cap": 1086111490891.2001,
+      "close": 56.4,
+      "market_cap": 1109722610258.4,
       "market_cap_method": "A",
       "rank": 12,
       "in_0050": true,
@@ -125,28 +125,28 @@
     {
       "code": "2303",
       "name": "聯電",
-      "close": 82.1,
-      "market_cap": 1034181884607.9999,
+      "close": 82.3,
+      "market_cap": 1036701207104.0,
       "market_cap_method": "A",
       "rank": 13,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2408",
-      "name": "南亞科",
-      "close": 276.5,
-      "market_cap": 953981929691.0,
+      "code": "6669",
+      "name": "緯穎",
+      "close": 1675.0,
+      "market_cap": 978242710825.0,
       "market_cap_method": "A",
       "rank": 14,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "close": 1545.0,
-      "market_cap": 902319395955.0,
+      "code": "2408",
+      "name": "南亞科",
+      "close": 270.0,
+      "market_cap": 931555591380.0,
       "market_cap_method": "A",
       "rank": 15,
       "in_0050": true,
@@ -155,48 +155,48 @@
     {
       "code": "3037",
       "name": "欣興",
-      "close": 532.0,
-      "market_cap": 874540550912.0,
+      "close": 561.0,
+      "market_cap": 922212874176.0,
       "market_cap_method": "A",
       "rank": 16,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "close": 1495.0,
-      "market_cap": 838871256015.0,
+      "code": "3017",
+      "name": "奇鋐",
+      "close": 2325.0,
+      "market_cap": 917162761275.0,
       "market_cap_method": "A",
       "rank": 17,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "close": 2115.0,
-      "market_cap": 834322253805.0,
+      "code": "2345",
+      "name": "智邦",
+      "close": 1590.0,
+      "market_cap": 892177456230.0,
       "market_cap_method": "A",
       "rank": 18,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "close": 57.6,
-      "market_cap": 812783926252.8,
+      "code": "3443",
+      "name": "創意",
+      "close": 6445.0,
+      "market_cap": 863706766395.0,
       "market_cap_method": "A",
       "rank": 19,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "close": 6030.0,
-      "market_cap": 808091823330.0,
+      "code": "2885",
+      "name": "元大金",
+      "close": 58.1,
+      "market_cap": 819839342279.3,
       "market_cap_method": "A",
       "rank": 20,
       "in_0050": true,
@@ -205,8 +205,8 @@
     {
       "code": "2887",
       "name": "台新新光金",
-      "close": 31.45,
-      "market_cap": 789868699805.65,
+      "close": 32.1,
+      "market_cap": 806193490103.7001,
       "market_cap_method": "A",
       "rank": 21,
       "in_0050": true,
@@ -215,28 +215,28 @@
     {
       "code": "6505",
       "name": "台塑化",
-      "close": 75.0,
-      "market_cap": 714446973900.0,
+      "close": 76.6,
+      "market_cap": 729688509343.2,
       "market_cap_method": "A",
       "rank": 22,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2395",
-      "name": "研華",
-      "close": 813.0,
-      "market_cap": 709002678195.0,
+      "code": "3653",
+      "name": "健策",
+      "close": 4925.0,
+      "market_cap": 724977523150.0,
       "market_cap_method": "A",
       "rank": 23,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "3653",
-      "name": "健策",
-      "close": 4480.0,
-      "market_cap": 659471939840.0,
+      "code": "2395",
+      "name": "研華",
+      "close": 807.0,
+      "market_cap": 703770186105.0,
       "market_cap_method": "A",
       "rank": 24,
       "in_0050": true,
@@ -245,8 +245,8 @@
     {
       "code": "2327",
       "name": "國巨*",
-      "close": 319.0,
-      "market_cap": 658137979378.0,
+      "close": 323.0,
+      "market_cap": 666390493226.0,
       "market_cap_method": "A",
       "rank": 25,
       "in_0050": true,
@@ -255,8 +255,8 @@
     {
       "code": "2884",
       "name": "玉山金",
-      "close": 37.0,
-      "market_cap": 655769887427.0,
+      "close": 36.7,
+      "market_cap": 650452834285.7001,
       "market_cap_method": "A",
       "rank": 26,
       "in_0050": true,
@@ -275,8 +275,8 @@
     {
       "code": "6446",
       "name": "藥華藥",
-      "close": 1445.0,
-      "market_cap": 610429609020.0,
+      "close": 1440.0,
+      "market_cap": 608317395840.0,
       "market_cap_method": "A",
       "rank": 28,
       "in_0050": true,
@@ -285,8 +285,8 @@
     {
       "code": "2357",
       "name": "華碩",
-      "close": 781.0,
-      "market_cap": 580095778680.0,
+      "close": 785.0,
+      "market_cap": 583066819800.0,
       "market_cap_method": "A",
       "rank": 29,
       "in_0050": true,
@@ -295,18 +295,18 @@
     {
       "code": "2603",
       "name": "長榮",
-      "close": 256.5,
-      "market_cap": 555333528474.0,
+      "close": 256.0,
+      "market_cap": 554251006976.0,
       "market_cap_method": "A",
       "rank": 30,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "3008",
-      "name": "大立光",
-      "close": 3845.0,
-      "market_cap": 502919067465.0,
+      "code": "2059",
+      "name": "川湖",
+      "close": 5525.0,
+      "market_cap": 526516322800.0,
       "market_cap_method": "A",
       "rank": 31,
       "in_0050": true,
@@ -315,58 +315,58 @@
     {
       "code": "2880",
       "name": "華南金",
-      "close": 35.45,
-      "market_cap": 498289976497.55005,
+      "close": 36.65,
+      "market_cap": 515157338184.35,
       "market_cap_method": "A",
       "rank": 32,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2059",
-      "name": "川湖",
-      "close": 5220.0,
-      "market_cap": 497450715840.0,
+      "code": "3008",
+      "name": "大立光",
+      "close": 3870.0,
+      "market_cap": 506189022390.0,
       "market_cap_method": "A",
       "rank": 33,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2890",
-      "name": "永豐金",
-      "close": 31.95,
-      "market_cap": 492738290635.95,
+      "code": "3231",
+      "name": "緯創",
+      "close": 147.0,
+      "market_cap": 504186810750.0,
       "market_cap_method": "A",
       "rank": 34,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "3231",
-      "name": "緯創",
-      "close": 143.5,
-      "market_cap": 492182362875.0,
+      "code": "2890",
+      "name": "永豐金",
+      "close": 32.65,
+      "market_cap": 503533808740.64996,
       "market_cap_method": "A",
       "rank": 35,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2883",
-      "name": "凱基金",
-      "close": 28.05,
-      "market_cap": 476137879923.75,
+      "code": "2301",
+      "name": "光寶科",
+      "close": 215.0,
+      "market_cap": 489363169045.0,
       "market_cap_method": "A",
       "rank": 36,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2344",
-      "name": "華邦電",
-      "close": 100.0,
-      "market_cap": 472049080200.0,
+      "code": "2883",
+      "name": "凱基金",
+      "close": 28.65,
+      "market_cap": 486322647408.75,
       "market_cap_method": "A",
       "rank": 37,
       "in_0050": true,
@@ -375,8 +375,8 @@
     {
       "code": "2892",
       "name": "第一金",
-      "close": 32.65,
-      "market_cap": 469489651422.5,
+      "close": 32.55,
+      "market_cap": 468051704557.49994,
       "market_cap_method": "A",
       "rank": 38,
       "in_0050": true,
@@ -393,32 +393,22 @@
       "change": ""
     },
     {
-      "code": "2301",
-      "name": "光寶科",
-      "close": 201.0,
-      "market_cap": 457497660363.0,
+      "code": "2344",
+      "name": "華邦電",
+      "close": 98.1,
+      "market_cap": 463080147676.19995,
       "market_cap_method": "A",
       "rank": 40,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2379",
-      "name": "瑞昱",
-      "close": 856.0,
-      "market_cap": 441278820696.0,
-      "market_cap_method": "A",
-      "rank": 41,
-      "in_0050": false,
-      "change": "Add"
-    },
-    {
       "code": "7769",
       "name": "鴻勁",
-      "close": 2445.0,
-      "market_cap": 439928850000.0,
+      "close": 2450.0,
+      "market_cap": 440828500000.0,
       "market_cap_method": "A",
-      "rank": 42,
+      "rank": 41,
       "in_0050": true,
       "change": ""
     },
@@ -428,8 +418,18 @@
       "close": 77.0,
       "market_cap": 437515187417.0,
       "market_cap_method": "A",
-      "rank": 43,
+      "rank": 42,
       "in_0050": true,
+      "change": ""
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "close": 830.0,
+      "market_cap": 427875492030.0,
+      "market_cap_method": "A",
+      "rank": 43,
+      "in_0050": false,
       "change": ""
     },
     {
@@ -443,20 +443,20 @@
       "change": ""
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "close": 58.2,
-      "market_cap": 370486113454.2,
+      "code": "2360",
+      "name": "致茂",
+      "close": 894.0,
+      "market_cap": 380169693348.0,
       "market_cap_method": "A",
       "rank": 45,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2360",
-      "name": "致茂",
-      "close": 870.0,
-      "market_cap": 369963795540.0,
+      "code": "1301",
+      "name": "台塑",
+      "close": 59.0,
+      "market_cap": 375578706079.0,
       "market_cap_method": "A",
       "rank": 46,
       "in_0050": true,
@@ -465,8 +465,8 @@
     {
       "code": "4904",
       "name": "遠傳",
-      "close": 102.0,
-      "market_cap": 367985946414.0,
+      "close": 101.0,
+      "market_cap": 364378241057.0,
       "market_cap_method": "A",
       "rank": 47,
       "in_0050": true,
@@ -475,8 +475,8 @@
     {
       "code": "3661",
       "name": "世芯-KY",
-      "close": 4200.0,
-      "market_cap": 362920588800.0,
+      "close": 4125.0,
+      "market_cap": 356439864000.0,
       "market_cap_method": "A",
       "rank": 48,
       "in_0050": false,
@@ -485,70 +485,80 @@
     {
       "code": "1326",
       "name": "台化",
-      "close": 59.4,
-      "market_cap": 348154465685.39996,
+      "close": 60.1,
+      "market_cap": 352257296089.10004,
       "market_cap_method": "A",
       "rank": 49,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2207",
-      "name": "和泰車",
-      "close": 564.0,
-      "market_cap": 314205961152.0,
+      "code": "2368",
+      "name": "金像電",
+      "close": 612.0,
+      "market_cap": 324724122864.0,
       "market_cap_method": "A",
       "rank": 50,
-      "in_0050": false,
+      "in_0050": true,
       "change": ""
     },
     {
-      "code": "2368",
-      "name": "金像電",
-      "close": 587.0,
-      "market_cap": 311459248564.0,
+      "code": "2207",
+      "name": "和泰車",
+      "close": 563.0,
+      "market_cap": 313648858384.0,
       "market_cap_method": "A",
       "rank": 51,
-      "in_0050": true,
+      "in_0050": false,
       "change": ""
     },
     {
       "code": "4958",
       "name": "臻鼎-KY",
-      "close": 260.5,
-      "market_cap": 295800372453.5,
+      "close": 262.5,
+      "market_cap": 298071392587.5,
       "market_cap_method": "A",
       "rank": 52,
       "in_0050": true,
       "change": ""
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "close": 102.5,
-      "market_cap": 287629995032.5,
+      "code": "8046",
+      "name": "南電",
+      "close": 459.5,
+      "market_cap": 296913041276.5,
       "market_cap_method": "A",
       "rank": 53,
+      "in_0050": true,
+      "change": ""
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "close": 103.0,
+      "market_cap": 289033068179.0,
+      "market_cap_method": "A",
+      "rank": 54,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "8046",
-      "name": "南電",
-      "close": 445.0,
-      "market_cap": 287543641715.0,
+      "code": "3036",
+      "name": "文曄",
+      "close": 214.5,
+      "market_cap": 288834299539.5,
       "market_cap_method": "A",
-      "rank": 54,
-      "in_0050": true,
+      "rank": 55,
+      "in_0050": false,
       "change": ""
     },
     {
       "code": "2801",
       "name": "彰銀",
-      "close": 23.0,
-      "market_cap": 277384540407.0,
+      "close": 22.95,
+      "market_cap": 276781530536.55,
       "market_cap_method": "A",
-      "rank": 55,
+      "rank": 56,
       "in_0050": false,
       "change": ""
     },
@@ -558,25 +568,15 @@
       "close": 17.35,
       "market_cap": 272999838297.95,
       "market_cap_method": "A",
-      "rank": 56,
+      "rank": 57,
       "in_0050": false,
       "change": ""
     },
     {
       "code": "3034",
       "name": "聯詠",
-      "close": 438.5,
-      "market_cap": 268147779156.5,
-      "market_cap_method": "A",
-      "rank": 57,
-      "in_0050": false,
-      "change": ""
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "close": 198.0,
-      "market_cap": 266616276498.0,
+      "close": 437.0,
+      "market_cap": 267230511953.0,
       "market_cap_method": "A",
       "rank": 58,
       "in_0050": false,
@@ -585,8 +585,8 @@
     {
       "code": "3044",
       "name": "健鼎",
-      "close": 476.5,
-      "market_cap": 250451210397.0,
+      "close": 482.0,
+      "market_cap": 253342042836.0,
       "market_cap_method": "A",
       "rank": 59,
       "in_0050": false,
@@ -595,8 +595,8 @@
     {
       "code": "2618",
       "name": "長榮航",
-      "close": 45.7,
-      "market_cap": 246800306109.50003,
+      "close": 45.6,
+      "market_cap": 246260261676.0,
       "market_cap_method": "A",
       "rank": 60,
       "in_0050": false,
@@ -605,8 +605,8 @@
     {
       "code": "3481",
       "name": "群創",
-      "close": 30.7,
-      "market_cap": 246348261445.9,
+      "close": 30.4,
+      "market_cap": 243940949444.8,
       "market_cap_method": "A",
       "rank": 61,
       "in_0050": false,
@@ -615,8 +615,8 @@
     {
       "code": "5876",
       "name": "上海商銀",
-      "close": 49.95,
-      "market_cap": 245265447591.45,
+      "close": 49.55,
+      "market_cap": 243301359923.05,
       "market_cap_method": "A",
       "rank": 62,
       "in_0050": false,
@@ -625,58 +625,58 @@
     {
       "code": "3665",
       "name": "貿聯-KY",
-      "close": 1145.0,
-      "market_cap": 228517273725.0,
+      "close": 1150.0,
+      "market_cap": 229679040750.0,
       "market_cap_method": "A",
       "rank": 63,
       "in_0050": true,
       "change": "Delete"
     },
     {
-      "code": "6770",
-      "name": "力積電",
-      "close": 47.25,
-      "market_cap": 222975920664.0,
+      "code": "4938",
+      "name": "和碩",
+      "close": 83.8,
+      "market_cap": 224202201082.6,
       "market_cap_method": "A",
       "rank": 64,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "4938",
-      "name": "和碩",
-      "close": 83.1,
-      "market_cap": 222329390333.69998,
+      "code": "2313",
+      "name": "華通",
+      "close": 178.5,
+      "market_cap": 220236975136.5,
       "market_cap_method": "A",
       "rank": 65,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2313",
-      "name": "華通",
-      "close": 171.0,
-      "market_cap": 210983320719.0,
+      "code": "6770",
+      "name": "力積電",
+      "close": 46.65,
+      "market_cap": 220144480401.6,
       "market_cap_method": "A",
       "rank": 66,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2609",
-      "name": "陽明",
-      "close": 60.2,
-      "market_cap": 210224677054.0,
+      "code": "1519",
+      "name": "華城",
+      "close": 611.0,
+      "market_cap": 212303515619.0,
       "market_cap_method": "A",
       "rank": 67,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2449",
-      "name": "京元電子",
-      "close": 162.5,
-      "market_cap": 208630876675.0,
+      "code": "2609",
+      "name": "陽明",
+      "close": 60.4,
+      "market_cap": 210923097908.0,
       "market_cap_method": "A",
       "rank": 68,
       "in_0050": false,
@@ -685,18 +685,18 @@
     {
       "code": "2912",
       "name": "統一超",
-      "close": 200.0,
-      "market_cap": 207924451000.0,
+      "close": 201.5,
+      "market_cap": 209483884382.5,
       "market_cap_method": "A",
       "rank": 69,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "1519",
-      "name": "華城",
-      "close": 590.0,
-      "market_cap": 205006668110.0,
+      "code": "2449",
+      "name": "京元電子",
+      "close": 162.0,
+      "market_cap": 207988935516.0,
       "market_cap_method": "A",
       "rank": 70,
       "in_0050": false,
@@ -705,8 +705,8 @@
     {
       "code": "1590",
       "name": "亞德客-KY",
-      "close": 1005.0,
-      "market_cap": 200999997990.0,
+      "close": 1030.0,
+      "market_cap": 205999997940.0,
       "market_cap_method": "A",
       "rank": 71,
       "in_0050": false,
@@ -715,8 +715,8 @@
     {
       "code": "3533",
       "name": "嘉澤",
-      "close": 1775.0,
-      "market_cap": 199749076525.0,
+      "close": 1770.0,
+      "market_cap": 199186403070.0,
       "market_cap_method": "A",
       "rank": 72,
       "in_0050": false,
@@ -725,8 +725,8 @@
     {
       "code": "3189",
       "name": "景碩",
-      "close": 354.5,
-      "market_cap": 186786106720.0,
+      "close": 357.5,
+      "market_cap": 188366807200.0,
       "market_cap_method": "A",
       "rank": 73,
       "in_0050": false,
@@ -735,48 +735,48 @@
     {
       "code": "1101",
       "name": "台泥",
-      "close": 23.45,
-      "market_cap": 176418611849.9,
+      "close": 24.25,
+      "market_cap": 182437157243.5,
       "market_cap_method": "A",
       "rank": 74,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2404",
-      "name": "漢唐",
-      "close": 899.0,
-      "market_cap": 171337441502.0,
+      "code": "2376",
+      "name": "技嘉",
+      "close": 241.0,
+      "market_cap": 173493221526.0,
       "market_cap_method": "A",
       "rank": 75,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2376",
-      "name": "技嘉",
-      "close": 236.5,
-      "market_cap": 170253721539.0,
+      "code": "2404",
+      "name": "漢唐",
+      "close": 905.0,
+      "market_cap": 172480961690.0,
       "market_cap_method": "A",
       "rank": 76,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
-      "close": 93.4,
-      "market_cap": 163043671145.6,
+      "code": "3702",
+      "name": "大聯大",
+      "close": 94.7,
+      "market_cap": 165855146872.9,
       "market_cap_method": "A",
       "rank": 77,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2409",
-      "name": "友達",
-      "close": 21.5,
-      "market_cap": 162262627898.0,
+      "code": "5871",
+      "name": "中租-KY",
+      "close": 94.1,
+      "market_cap": 164265625854.4,
       "market_cap_method": "A",
       "rank": 78,
       "in_0050": false,
@@ -785,30 +785,40 @@
     {
       "code": "2834",
       "name": "臺企銀",
-      "close": 15.55,
-      "market_cap": 161693972083.45,
+      "close": 15.6,
+      "market_cap": 162213888392.4,
       "market_cap_method": "A",
       "rank": 79,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "3702",
-      "name": "大聯大",
-      "close": 87.5,
-      "market_cap": 153245251862.5,
+      "code": "2409",
+      "name": "友達",
+      "close": 21.2,
+      "market_cap": 159998498206.4,
       "market_cap_method": "A",
       "rank": 80,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "6526",
-      "name": "達發",
-      "close": 904.0,
-      "market_cap": 151425020816.0,
+      "code": "6213",
+      "name": "聯茂",
+      "close": 407.5,
+      "market_cap": 148174016335.0,
       "market_cap_method": "A",
       "rank": 81,
+      "in_0050": false,
+      "change": ""
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "close": 871.0,
+      "market_cap": 145897337534.0,
+      "market_cap_method": "A",
+      "rank": 82,
       "in_0050": false,
       "change": ""
     },
@@ -818,45 +828,35 @@
       "close": 50.0,
       "market_cap": 145403040000.0,
       "market_cap_method": "A",
-      "rank": 82,
+      "rank": 83,
       "in_0050": false,
       "change": ""
     },
     {
       "code": "2356",
       "name": "英業達",
-      "close": 39.8,
-      "market_cap": 142781507626.8,
-      "market_cap_method": "A",
-      "rank": 83,
-      "in_0050": false,
-      "change": ""
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "close": 392.0,
-      "market_cap": 142537949456.0,
+      "close": 40.0,
+      "market_cap": 143499002640.0,
       "market_cap_method": "A",
       "rank": 84,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "1402",
-      "name": "遠東新",
-      "close": 26.55,
-      "market_cap": 142118837276.85,
+      "code": "6239",
+      "name": "力成",
+      "close": 189.0,
+      "market_cap": 143478713826.0,
       "market_cap_method": "A",
       "rank": 85,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "6239",
-      "name": "力成",
-      "close": 186.5,
-      "market_cap": 141580847241.0,
+      "code": "1402",
+      "name": "遠東新",
+      "close": 26.65,
+      "market_cap": 142654124799.55,
       "market_cap_method": "A",
       "rank": 86,
       "in_0050": false,
@@ -865,8 +865,8 @@
     {
       "code": "1504",
       "name": "東元",
-      "close": 59.3,
-      "market_cap": 140922932561.19998,
+      "close": 59.8,
+      "market_cap": 142111152903.19998,
       "market_cap_method": "A",
       "rank": 87,
       "in_0050": false,
@@ -883,10 +883,10 @@
       "change": ""
     },
     {
-      "code": "6285",
-      "name": "啟碁",
-      "close": 282.0,
-      "market_cap": 139113148998.0,
+      "code": "2049",
+      "name": "上銀",
+      "close": 394.5,
+      "market_cap": 139571038680.0,
       "market_cap_method": "A",
       "rank": 89,
       "in_0050": false,
@@ -895,18 +895,18 @@
     {
       "code": "6139",
       "name": "亞翔",
-      "close": 578.0,
-      "market_cap": 136162768472.0,
+      "close": 592.0,
+      "market_cap": 139460828608.0,
       "market_cap_method": "A",
       "rank": 90,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2049",
-      "name": "上銀",
-      "close": 379.0,
-      "market_cap": 134087258960.0,
+      "code": "6285",
+      "name": "啟碁",
+      "close": 278.5,
+      "market_cap": 137386567361.5,
       "market_cap_method": "A",
       "rank": 91,
       "in_0050": false,
@@ -915,8 +915,8 @@
     {
       "code": "2610",
       "name": "華航",
-      "close": 21.05,
-      "market_cap": 129352009145.90001,
+      "close": 20.95,
+      "market_cap": 128737510290.09999,
       "market_cap_method": "A",
       "rank": 92,
       "in_0050": false,
@@ -925,18 +925,18 @@
     {
       "code": "1605",
       "name": "華新",
-      "close": 28.8,
-      "market_cap": 127622388902.40001,
+      "close": 29.0,
+      "market_cap": 128508655492.0,
       "market_cap_method": "A",
       "rank": 93,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "6415",
-      "name": "矽力*-KY",
-      "close": 322.5,
-      "market_cap": 125892044602.5,
+      "code": "2451",
+      "name": "創見",
+      "close": 297.5,
+      "market_cap": 128310165812.5,
       "market_cap_method": "A",
       "rank": 94,
       "in_0050": false,
@@ -945,18 +945,18 @@
     {
       "code": "6919",
       "name": "康霈*",
-      "close": 80.6,
-      "market_cap": 125772178115.99998,
+      "close": 80.7,
+      "market_cap": 125928223002.0,
       "market_cap_method": "A",
       "rank": 95,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "2451",
-      "name": "創見",
-      "close": 291.5,
-      "market_cap": 125722397762.5,
+      "code": "6415",
+      "name": "矽力*-KY",
+      "close": 320.5,
+      "market_cap": 125111318744.5,
       "market_cap_method": "A",
       "rank": 96,
       "in_0050": false,
@@ -965,8 +965,8 @@
     {
       "code": "2347",
       "name": "聯強",
-      "close": 73.2,
-      "market_cap": 122093718057.6,
+      "close": 73.9,
+      "market_cap": 123261280935.20001,
       "market_cap_method": "A",
       "rank": 97,
       "in_0050": false,
@@ -975,8 +975,8 @@
     {
       "code": "2027",
       "name": "大成鋼",
-      "close": 46.9,
-      "market_cap": 121201822843.5,
+      "close": 46.85,
+      "market_cap": 121072609812.75,
       "market_cap_method": "A",
       "rank": 98,
       "in_0050": false,
@@ -985,18 +985,18 @@
     {
       "code": "2337",
       "name": "旺宏",
-      "close": 59.5,
-      "market_cap": 118182528012.5,
+      "close": 59.4,
+      "market_cap": 117983901915.0,
       "market_cap_method": "A",
       "rank": 99,
       "in_0050": false,
       "change": ""
     },
     {
-      "code": "7750",
-      "name": "新代",
-      "close": 1615.0,
-      "market_cap": 116026445000.0,
+      "code": "2324",
+      "name": "仁寶",
+      "close": 26.0,
+      "market_cap": 114585812250.0,
       "market_cap_method": "A",
       "rank": 100,
       "in_0050": false,
@@ -1009,7 +1009,7 @@
       "name": "台積電",
       "rank": 1,
       "weight": 60.26,
-      "market_cap": 53550333663050.0,
+      "market_cap": 54976613736400.0,
       "change": ""
     },
     {
@@ -1017,7 +1017,7 @@
       "name": "聯發科",
       "rank": 2,
       "weight": 6.02,
-      "market_cap": 5633282913570.0,
+      "market_cap": 5641307533105.0,
       "change": ""
     },
     {
@@ -1025,7 +1025,7 @@
       "name": "鴻海",
       "rank": 3,
       "weight": 3.2,
-      "market_cap": 3089626356091.5,
+      "market_cap": 3167042961825.0,
       "change": ""
     },
     {
@@ -1033,7 +1033,7 @@
       "name": "台達電",
       "rank": 4,
       "weight": 2.33,
-      "market_cap": 2571567895710.0,
+      "market_cap": 2688457345515.0,
       "change": ""
     },
     {
@@ -1041,7 +1041,7 @@
       "name": "日月光投控",
       "rank": 5,
       "weight": 1.96,
-      "market_cap": 2228336309149.5,
+      "market_cap": 2279949335444.0,
       "change": ""
     },
     {
@@ -1049,7 +1049,7 @@
       "name": "富邦金",
       "rank": 6,
       "weight": 1.21,
-      "market_cap": 1757924301476.0,
+      "market_cap": 1743916936524.0,
       "change": ""
     },
     {
@@ -1065,7 +1065,7 @@
       "name": "國泰金",
       "rank": 8,
       "weight": 1.06,
-      "market_cap": 1381839594057.6,
+      "market_cap": 1400909567224.0,
       "change": ""
     },
     {
@@ -1073,7 +1073,7 @@
       "name": "中華電",
       "rank": 9,
       "weight": 0.75,
-      "market_cap": 1314887189377.5,
+      "market_cap": 1318765912650.0,
       "change": ""
     },
     {
@@ -1081,7 +1081,7 @@
       "name": "廣達",
       "rank": 10,
       "weight": 0.97,
-      "market_cap": 1189158141564.0,
+      "market_cap": 1215857719872.0,
       "change": ""
     },
     {
@@ -1089,7 +1089,7 @@
       "name": "台光電",
       "rank": 11,
       "weight": 1.1,
-      "market_cap": 1107212242260.0,
+      "market_cap": 1164543620500.0,
       "change": ""
     },
     {
@@ -1097,7 +1097,7 @@
       "name": "中信金",
       "rank": 12,
       "weight": 1.16,
-      "market_cap": 1086111490891.2001,
+      "market_cap": 1109722610258.4,
       "change": ""
     },
     {
@@ -1105,23 +1105,23 @@
       "name": "聯電",
       "rank": 13,
       "weight": 1.12,
-      "market_cap": 1034181884607.9999,
-      "change": ""
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "rank": 14,
-      "weight": 0.41,
-      "market_cap": 953981929691.0,
+      "market_cap": 1036701207104.0,
       "change": ""
     },
     {
       "code": "6669",
       "name": "緯穎",
-      "rank": 15,
+      "rank": 14,
       "weight": 0.6,
-      "market_cap": 902319395955.0,
+      "market_cap": 978242710825.0,
+      "change": ""
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "rank": 15,
+      "weight": 0.41,
+      "market_cap": 931555591380.0,
       "change": ""
     },
     {
@@ -1129,39 +1129,39 @@
       "name": "欣興",
       "rank": 16,
       "weight": 0.9,
-      "market_cap": 874540550912.0,
-      "change": ""
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "rank": 17,
-      "weight": 0.93,
-      "market_cap": 838871256015.0,
+      "market_cap": 922212874176.0,
       "change": ""
     },
     {
       "code": "3017",
       "name": "奇鋐",
-      "rank": 18,
+      "rank": 17,
       "weight": 0.87,
-      "market_cap": 834322253805.0,
+      "market_cap": 917162761275.0,
       "change": ""
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "rank": 19,
-      "weight": 0.78,
-      "market_cap": 812783926252.8,
+      "code": "2345",
+      "name": "智邦",
+      "rank": 18,
+      "weight": 0.93,
+      "market_cap": 892177456230.0,
       "change": ""
     },
     {
       "code": "3443",
       "name": "創意",
-      "rank": 20,
+      "rank": 19,
       "weight": 0.64,
-      "market_cap": 808091823330.0,
+      "market_cap": 863706766395.0,
+      "change": ""
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "rank": 20,
+      "weight": 0.78,
+      "market_cap": 819839342279.3,
       "change": ""
     },
     {
@@ -1169,7 +1169,7 @@
       "name": "台新新光金",
       "rank": 21,
       "weight": 0.88,
-      "market_cap": 789868699805.65,
+      "market_cap": 806193490103.7001,
       "change": ""
     },
     {
@@ -1177,23 +1177,23 @@
       "name": "台塑化",
       "rank": 22,
       "weight": 0.1,
-      "market_cap": 714446973900.0,
-      "change": ""
-    },
-    {
-      "code": "2395",
-      "name": "研華",
-      "rank": 23,
-      "weight": 0.43,
-      "market_cap": 709002678195.0,
+      "market_cap": 729688509343.2,
       "change": ""
     },
     {
       "code": "3653",
       "name": "健策",
-      "rank": 24,
+      "rank": 23,
       "weight": 0.5,
-      "market_cap": 659471939840.0,
+      "market_cap": 724977523150.0,
+      "change": ""
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "rank": 24,
+      "weight": 0.43,
+      "market_cap": 703770186105.0,
       "change": ""
     },
     {
@@ -1201,7 +1201,7 @@
       "name": "國巨*",
       "rank": 25,
       "weight": 0.59,
-      "market_cap": 658137979378.0,
+      "market_cap": 666390493226.0,
       "change": ""
     },
     {
@@ -1209,7 +1209,7 @@
       "name": "玉山金",
       "rank": 26,
       "weight": 0.68,
-      "market_cap": 655769887427.0,
+      "market_cap": 650452834285.7001,
       "change": ""
     },
     {
@@ -1225,7 +1225,7 @@
       "name": "藥華藥",
       "rank": 28,
       "weight": 0.53,
-      "market_cap": 610429609020.0,
+      "market_cap": 608317395840.0,
       "change": ""
     },
     {
@@ -1233,7 +1233,7 @@
       "name": "華碩",
       "rank": 29,
       "weight": 0.62,
-      "market_cap": 580095778680.0,
+      "market_cap": 583066819800.0,
       "change": ""
     },
     {
@@ -1241,15 +1241,15 @@
       "name": "長榮",
       "rank": 30,
       "weight": 0.32,
-      "market_cap": 555333528474.0,
+      "market_cap": 554251006976.0,
       "change": ""
     },
     {
-      "code": "3008",
-      "name": "大立光",
+      "code": "2059",
+      "name": "川湖",
       "rank": 31,
-      "weight": 0.42,
-      "market_cap": 502919067465.0,
+      "weight": 0.35,
+      "market_cap": 526516322800.0,
       "change": ""
     },
     {
@@ -1257,47 +1257,47 @@
       "name": "華南金",
       "rank": 32,
       "weight": 0.4,
-      "market_cap": 498289976497.55005,
+      "market_cap": 515157338184.35,
       "change": ""
     },
     {
-      "code": "2059",
-      "name": "川湖",
+      "code": "3008",
+      "name": "大立光",
       "rank": 33,
-      "weight": 0.35,
-      "market_cap": 497450715840.0,
-      "change": ""
-    },
-    {
-      "code": "2890",
-      "name": "永豐金",
-      "rank": 34,
-      "weight": 0.52,
-      "market_cap": 492738290635.95,
+      "weight": 0.42,
+      "market_cap": 506189022390.0,
       "change": ""
     },
     {
       "code": "3231",
       "name": "緯創",
-      "rank": 35,
+      "rank": 34,
       "weight": 0.56,
-      "market_cap": 492182362875.0,
+      "market_cap": 504186810750.0,
+      "change": ""
+    },
+    {
+      "code": "2890",
+      "name": "永豐金",
+      "rank": 35,
+      "weight": 0.52,
+      "market_cap": 503533808740.64996,
+      "change": ""
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "rank": 36,
+      "weight": 0.49,
+      "market_cap": 489363169045.0,
       "change": ""
     },
     {
       "code": "2883",
       "name": "凱基金",
-      "rank": 36,
-      "weight": 0.53,
-      "market_cap": 476137879923.75,
-      "change": ""
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
       "rank": 37,
-      "weight": 0.35,
-      "market_cap": 472049080200.0,
+      "weight": 0.53,
+      "market_cap": 486322647408.75,
       "change": ""
     },
     {
@@ -1305,7 +1305,7 @@
       "name": "第一金",
       "rank": 38,
       "weight": 0.42,
-      "market_cap": 469489651422.5,
+      "market_cap": 468051704557.49994,
       "change": ""
     },
     {
@@ -1317,25 +1317,25 @@
       "change": ""
     },
     {
-      "code": "2301",
-      "name": "光寶科",
+      "code": "2344",
+      "name": "華邦電",
       "rank": 40,
-      "weight": 0.49,
-      "market_cap": 457497660363.0,
+      "weight": 0.35,
+      "market_cap": 463080147676.19995,
       "change": ""
     },
     {
       "code": "7769",
       "name": "鴻勁",
-      "rank": 42,
+      "rank": 41,
       "weight": 0.16,
-      "market_cap": 439928850000.0,
+      "market_cap": 440828500000.0,
       "change": ""
     },
     {
       "code": "1216",
       "name": "統一",
-      "rank": 43,
+      "rank": 42,
       "weight": 0.44,
       "market_cap": 437515187417.0,
       "change": ""
@@ -1349,19 +1349,19 @@
       "change": ""
     },
     {
-      "code": "1301",
-      "name": "台塑",
+      "code": "2360",
+      "name": "致茂",
       "rank": 45,
-      "weight": 0.28,
-      "market_cap": 370486113454.2,
+      "weight": 0.38,
+      "market_cap": 380169693348.0,
       "change": ""
     },
     {
-      "code": "2360",
-      "name": "致茂",
+      "code": "1301",
+      "name": "台塑",
       "rank": 46,
-      "weight": 0.38,
-      "market_cap": 369963795540.0,
+      "weight": 0.28,
+      "market_cap": 375578706079.0,
       "change": ""
     },
     {
@@ -1369,15 +1369,15 @@
       "name": "遠傳",
       "rank": 47,
       "weight": 0.21,
-      "market_cap": 367985946414.0,
+      "market_cap": 364378241057.0,
       "change": ""
     },
     {
       "code": "2368",
       "name": "金像電",
-      "rank": 51,
+      "rank": 50,
       "weight": 0.25,
-      "market_cap": 311459248564.0,
+      "market_cap": 324724122864.0,
       "change": ""
     },
     {
@@ -1385,15 +1385,15 @@
       "name": "臻鼎-KY",
       "rank": 52,
       "weight": 0.25,
-      "market_cap": 295800372453.5,
+      "market_cap": 298071392587.5,
       "change": ""
     },
     {
       "code": "8046",
       "name": "南電",
-      "rank": 54,
+      "rank": 53,
       "weight": 0.13,
-      "market_cap": 287543641715.0,
+      "market_cap": 296913041276.5,
       "change": ""
     },
     {
@@ -1401,40 +1401,29 @@
       "name": "貿聯-KY",
       "rank": 63,
       "weight": 0.24,
-      "market_cap": 228517273725.0,
+      "market_cap": 229679040750.0,
       "change": "Delete"
     }
   ],
-  "additions": [
-    {
-      "type": "Add",
-      "rank": 41,
-      "code": "2379",
-      "name": "瑞昱",
-      "market_cap": 441278820696.0,
-      "reason": "市值排名第41，尚未在0050",
-      "est_weight": 0.45,
-      "est_lots": 12288
-    }
-  ],
+  "additions": [],
   "deletions": [
     {
       "type": "Delete",
       "rank": 63,
       "code": "3665",
       "name": "貿聯-KY",
-      "market_cap": 228517273725.0,
+      "market_cap": 229679040750.0,
       "reason": "市值排名第63（≥57觸發）",
       "est_weight": 0.24,
       "est_lots": 5149
     }
   ],
-  "comp_source": "本地CSV（最後更新：2026-12-24）",
-  "aum_0050": 2348803914177.7,
+  "comp_source": "本地CSV（最後更新：2026-12-25）",
+  "aum_0050": 2405864317728.6006,
   "summary": {
     "top100_count": 100,
     "component_count": 50,
-    "add_count": 1,
+    "add_count": 0,
     "del_count": 1
   }
 }
