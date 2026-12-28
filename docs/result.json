@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 17:18",
-  "build_ts": 1798219134,
+  "updated_at": "2026-12-28 21:00",
+  "build_ts": 1798491619,
   "top100": [
     {
       "code": "2330",
@@ -1008,7 +1008,7 @@
       "code": "2330",
       "name": "台積電",
       "rank": 1,
-      "weight": 60.26,
+      "weight": 60.44,
       "market_cap": 54976613736400.0,
       "change": ""
     },
@@ -1016,7 +1016,7 @@
       "code": "2454",
       "name": "聯發科",
       "rank": 2,
-      "weight": 6.02,
+      "weight": 5.97,
       "market_cap": 5641307533105.0,
       "change": ""
     },
@@ -1024,7 +1024,7 @@
       "code": "2317",
       "name": "鴻海",
       "rank": 3,
-      "weight": 3.2,
+      "weight": 3.18,
       "market_cap": 3167042961825.0,
       "change": ""
     },
@@ -1032,7 +1032,7 @@
       "code": "2308",
       "name": "台達電",
       "rank": 4,
-      "weight": 2.33,
+      "weight": 2.36,
       "market_cap": 2688457345515.0,
       "change": ""
     },
@@ -1040,7 +1040,7 @@
       "code": "3711",
       "name": "日月光投控",
       "rank": 5,
-      "weight": 1.96,
+      "weight": 1.93,
       "market_cap": 2279949335444.0,
       "change": ""
     },
@@ -1048,7 +1048,7 @@
       "code": "2881",
       "name": "富邦金",
       "rank": 6,
-      "weight": 1.21,
+      "weight": 1.19,
       "market_cap": 1743916936524.0,
       "change": ""
     },
@@ -1056,7 +1056,7 @@
       "code": "1303",
       "name": "南亞",
       "rank": 7,
-      "weight": 1.05,
+      "weight": 1.04,
       "market_cap": 1455305761581.5,
       "change": ""
     },
@@ -1064,7 +1064,7 @@
       "code": "2882",
       "name": "國泰金",
       "rank": 8,
-      "weight": 1.06,
+      "weight": 1.03,
       "market_cap": 1400909567224.0,
       "change": ""
     },
@@ -1088,7 +1088,7 @@
       "code": "2383",
       "name": "台光電",
       "rank": 11,
-      "weight": 1.1,
+      "weight": 1.08,
       "market_cap": 1164543620500.0,
       "change": ""
     },
@@ -1096,7 +1096,7 @@
       "code": "2891",
       "name": "中信金",
       "rank": 12,
-      "weight": 1.16,
+      "weight": 1.15,
       "market_cap": 1109722610258.4,
       "change": ""
     },
@@ -1104,7 +1104,7 @@
       "code": "2303",
       "name": "聯電",
       "rank": 13,
-      "weight": 1.12,
+      "weight": 1.11,
       "market_cap": 1036701207104.0,
       "change": ""
     },
@@ -1112,7 +1112,7 @@
       "code": "6669",
       "name": "緯穎",
       "rank": 14,
-      "weight": 0.6,
+      "weight": 0.57,
       "market_cap": 978242710825.0,
       "change": ""
     },
@@ -1128,7 +1128,7 @@
       "code": "3037",
       "name": "欣興",
       "rank": 16,
-      "weight": 0.9,
+      "weight": 0.89,
       "market_cap": 922212874176.0,
       "change": ""
     },
@@ -1136,7 +1136,7 @@
       "code": "3017",
       "name": "奇鋐",
       "rank": 17,
-      "weight": 0.87,
+      "weight": 0.91,
       "market_cap": 917162761275.0,
       "change": ""
     },
@@ -1144,7 +1144,7 @@
       "code": "2345",
       "name": "智邦",
       "rank": 18,
-      "weight": 0.93,
+      "weight": 0.96,
       "market_cap": 892177456230.0,
       "change": ""
     },
@@ -1152,7 +1152,7 @@
       "code": "3443",
       "name": "創意",
       "rank": 19,
-      "weight": 0.64,
+      "weight": 0.6,
       "market_cap": 863706766395.0,
       "change": ""
     },
@@ -1160,7 +1160,7 @@
       "code": "2885",
       "name": "元大金",
       "rank": 20,
-      "weight": 0.78,
+      "weight": 0.77,
       "market_cap": 819839342279.3,
       "change": ""
     },
@@ -1168,7 +1168,7 @@
       "code": "2887",
       "name": "台新新光金",
       "rank": 21,
-      "weight": 0.88,
+      "weight": 0.86,
       "market_cap": 806193490103.7001,
       "change": ""
     },
@@ -1184,7 +1184,7 @@
       "code": "3653",
       "name": "健策",
       "rank": 23,
-      "weight": 0.5,
+      "weight": 0.52,
       "market_cap": 724977523150.0,
       "change": ""
     },
@@ -1200,7 +1200,7 @@
       "code": "2327",
       "name": "國巨*",
       "rank": 25,
-      "weight": 0.59,
+      "weight": 0.6,
       "market_cap": 666390493226.0,
       "change": ""
     },
@@ -1216,7 +1216,7 @@
       "code": "2886",
       "name": "兆豐金",
       "rank": 27,
-      "weight": 0.59,
+      "weight": 0.58,
       "market_cap": 633385252641.4,
       "change": ""
     },
@@ -1232,7 +1232,7 @@
       "code": "2357",
       "name": "華碩",
       "rank": 29,
-      "weight": 0.62,
+      "weight": 0.61,
       "market_cap": 583066819800.0,
       "change": ""
     },
@@ -1248,7 +1248,7 @@
       "code": "2059",
       "name": "川湖",
       "rank": 31,
-      "weight": 0.35,
+      "weight": 0.38,
       "market_cap": 526516322800.0,
       "change": ""
     },
@@ -1256,7 +1256,7 @@
       "code": "2880",
       "name": "華南金",
       "rank": 32,
-      "weight": 0.4,
+      "weight": 0.39,
       "market_cap": 515157338184.35,
       "change": ""
     },
@@ -1264,7 +1264,7 @@
       "code": "3008",
       "name": "大立光",
       "rank": 33,
-      "weight": 0.42,
+      "weight": 0.44,
       "market_cap": 506189022390.0,
       "change": ""
     },
@@ -1280,7 +1280,7 @@
       "code": "2890",
       "name": "永豐金",
       "rank": 35,
-      "weight": 0.52,
+      "weight": 0.51,
       "market_cap": 503533808740.64996,
       "change": ""
     },
@@ -1296,7 +1296,7 @@
       "code": "2883",
       "name": "凱基金",
       "rank": 37,
-      "weight": 0.53,
+      "weight": 0.52,
       "market_cap": 486322647408.75,
       "change": ""
     },
@@ -1344,7 +1344,7 @@
       "code": "5880",
       "name": "合庫金",
       "rank": 44,
-      "weight": 0.31,
+      "weight": 0.3,
       "market_cap": 393787528256.5,
       "change": ""
     },
@@ -1384,7 +1384,7 @@
       "code": "4958",
       "name": "臻鼎-KY",
       "rank": 52,
-      "weight": 0.25,
+      "weight": 0.24,
       "market_cap": 298071392587.5,
       "change": ""
     },
@@ -1415,11 +1415,11 @@
       "market_cap": 229679040750.0,
       "reason": "市值排名第63（≥57觸發）",
       "est_weight": 0.24,
-      "est_lots": 5149
+      "est_lots": 5150
     }
   ],
-  "comp_source": "本地CSV（最後更新：2026-12-25）",
-  "aum_0050": 2405864317728.6006,
+  "comp_source": "本地CSV（最後更新：2026-12-28）",
+  "aum_0050": 2406222607630.6,
   "summary": {
     "top100_count": 100,
     "component_count": 50,
